@@ -8,7 +8,7 @@ Object.is({ name: "John", age: 30 }, { name: "John", age: 30 }); //false
 Object.is(null, undefined); //false
 
 10 === 20; //false
-10 === "10" //false
+10 === "10"; //false
 3.14 !== 3.14; //false
 "TechUp" !== "TechUp"; //false
 NaN === NaN; //false
